@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ring -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M26,54a28,28 0,1 0,56 0a28,28 0,1 0,-56 0z M30.5,54a23.5,23.5 0,1 0,47 0a23.5,23.5 0,1 0,-47 0z" />
+    <!-- H monogram -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M41,40h6v11h14v-11h6v28h-6v-11.5h-14v11.5h-6z" />
+</vector>

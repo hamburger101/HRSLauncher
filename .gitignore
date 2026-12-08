@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/testapp/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# Release signing key and its passwords: never commit or share these. Back them up privately.
+/signing/
+/dist/
+
+# Kotlin compiler caches and build outputs (APKs are published as GitHub releases, not committed)
+.kotlin/
+/HRSLauncher.apk
+*.apk
+*.aab
+version.properties.bak
+# Never commit a signing key, wherever it is
+*.jks
+*.keystore
+keystore.properties
